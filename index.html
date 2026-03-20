@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio - Akshita Jha | CSE Student & Developer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">Akshita Jha</div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#achievements" class="nav-link">Achievements</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <div class="profile-container">
+                <div class="profile-image">
+                    <img src="WhatsApp Image 2026-03-19 at 11.23.20 AM.jpeg" alt="Profile Photo" id="profileImg">
+                    <p class="image-placeholder"></p>
+                </div>
+            </div>
+            <div class="hero-text">
+                <h1 class="hero-title">Hi, I'm Akshita Jha</h1>
+                <p class="hero-subtitle">CSE Student | Developer | Tech Enthusiast</p>
+                <p class="hero-description">Fresher with passion for coding and cybersecurity. Winner of Cybersecurity Hackathon. Ready to contribute innovative solutions to your organization!</p>
+                <button class="cta-button" onclick="scrollToSection('contact')">Get In Touch</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-content">
+                <p class="about-text">
+                    I am a Computer Science and Engineering (CSE) student with a strong passion for developing solutions and exploring the cybersecurity domain. With hands-on experience in multiple programming languages and development tools, I am eager to apply my skills and knowledge to create meaningful contributions in a professional environment.
+                </p>
+                <p class="about-text">
+                    As a fresher, I bring enthusiasm, quick learning ability, and dedication to every project. I have successfully participated and won a hackathon in the cybersecurity domain, which strengthened my problem-solving skills and technical knowledge. I am excited to join a dynamic team where I can grow professionally and make a real impact.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="skills">
+        <div class="container">
+            <h2 class="section-title">Technical Skills</h2>
+            <div class="skills-grid">
+                <!-- Programming Languages -->
+                <div class="skill-category">
+                    <h3 class="category-title">Programming Languages</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">Python</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress python-progress"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">C</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress c-progress"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Web Development -->
+                <div class="skill-category">
+                    <h3 class="category-title">Web Development</h3>
+                    <div class="skill-items">
+                        <div class="skill-item">
+                            <span class="skill-name">HTML</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress html-progress"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">CSS</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress css-progress"></div>
+                            </div>
+                        </div>
+                        <div class="skill-item">
+                            <span class="skill-name">React</span>
+                            <div class="skill-bar">
+                                <div class="skill-progress react-progress"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tools & Technologies -->
+                <div class="skill-category">
+                    <h3 class="category-title">Tools & Technologies</h3>
+                    <div class="skill-items">
+                        <div class="skill-tag">Git</div>
+                        <div class="skill-tag">GitHub</div>
+                        <div class="skill-tag">Bash</div>
+                        <div class="skill-tag">Linux</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Achievements Section -->
+    <section id="achievements" class="achievements">
+        <div class="container">
+            <h2 class="section-title">Achievements</h2>
+            <div class="achievements-grid">
+                <div class="achievement-card">
+                    <div class="achievement-icon">🏆</div>
+                    <h3>Cybersecurity Hackathon Winner</h3>
+                    <p>Won first place in a competitive hackathon focused on cybersecurity solutions. Demonstrated strong problem-solving and technical skills.</p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon">🎓</div>
+                    <h3>CSE Student</h3>
+                    <p>Pursuing Computer Science and Engineering with focus on practical programming and software development.</p>
+                </div>
+                <div class="achievement-card">
+                    <div class="achievement-icon">💡</div>
+                    <h3>Tech Enthusiast</h3>
+                    <p>Passionate learner always exploring new technologies, frameworks, and best practices in software development.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Let's Work Together</h2>
+            <p class="contact-subtitle">As a fresher, I'm eager to contribute my skills and enthusiasm to innovative projects. I'm interested in opportunities to grow professionally and make a positive impact in your organization.</p>
+            <div class="contact-form">
+                <input type="text" id="nameInput" placeholder="your name" class="input-field">
+                <input type="email" id="emailInput" placeholder="your email" class="input-field">
+                <textarea id="messageInput" placeholder="Your Message" class="input-field textarea"></textarea>
+                <button class="submit-button" onclick="submitForm()">Send Message</button>
+                <p class="form-message" id="formMessage"></p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Akshita Jha. All rights reserved. | CSE Student | Open to Opportunities</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
